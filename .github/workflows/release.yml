@@ -1,0 +1,27 @@
+# Makes a release from the files the private repository hands over on "incoming".
+name: Release
+on:
+  push:
+    branches: [incoming]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          read -r build name sum < <(python3 -c "import json;d=json.load(open('update.json'));print(d['build'],d['name'],d['sha256'])")
+          echo "$sum  BeyondMoney.apk" | sha256sum -c -
+          curl -fsSL "https://github.com/$GH_REPO/releases/latest/download/update.json" -o live.json
+          live=$(python3 -c "import json;print(json.load(open('live.json',encoding='utf-8-sig'))['build'])")
+          [ "$build" -gt "$live" ] || { echo "Build $build is not above $live"; exit 1; }
+          python3 -c "import json;print('\n'.join(json.load(open('update.json'))['notes']))" > notes.txt
+          # Both files at once, so the description never points at another build.
+          gh release create "v$name-b$build" BeyondMoney.apk update.json --target main --title "Beyond Money $name ($build)" --notes-file notes.txt --latest
