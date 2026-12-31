@@ -1,0 +1,25 @@
+{
+  "build": 63,
+  "name": "1.39.0",
+  "url": "https://github.com/mashel971/beyond-money-releases/releases/download/v1.39.0-b63/BeyondMoney.apk",
+  "sha256": "66077380f9522b6b271ec174c9830693f76d6ad67f89172bccfd7fb772aa7a49",
+  "notes": [
+    "New under More: \"Privacy and security\". It shows what is guarded, what could be better on your phone, and everything that can leave it. There you can also hide the app from screenshots, recordings and shared screens.",
+    "More locks inside: when you change phones Android no longer copies this app's data by itself, so take it along with Backup; updates are checked more strictly, and half a person's name is hidden too before a question goes to Gemini.",
+    "The card at the top of the Ledger can be folded away with the small arrow over it, and stays that way until you open it. Making a PDF or Excel file, and reading a card statement, no longer freezes the screen.",
+    "\"Banks and their messages\" no longer freezes when a bank is turned on or off, or when you come back from a sender. Saving an entry is quicker too.",
+    "New section \"Plan\" in the bar below: what is to pay in the next 30 days, what is coming up, and your bills, budgets, daily plan, goals and \"Looking ahead\", each with where it stands today. They moved there from More, which is shorter now.",
+    "The bar has a soft, even edge; the white at both ends is gone.",
+    "The last day to pay a card now comes from its PDF statement, or from the bank's message, when you have set no day yourself. \"Looking ahead\", what is safe to spend, the card list and reminders all use it.",
+    "A card bill that only the bank's message tells of is now in \"Ask or tell\" and in the \"Coming up\" widget too, as it was on the Ledger.",
+    "Tapping a bill reminder, the \"Coming up\" widget or \"Ask\" on a widget now opens its own page.",
+    "A payment notice now leaves the notification bar once you have entered that payment in the app.",
+    "The Ledger takes less room: In and Spent stand beside the total, and everything due is one slim list. What must be paid within 3 days is reddish. Slide a row away like a notification; it comes back when the day is near.",
+    "Bill reminders on the phone now also cover what you keep under Bills and regular income. Turn them on under More, Reminders and lock.",
+    "Two new home-screen widgets: \"This month\" and \"Coming up\". Amounts stay hidden until you tap the eye.",
+    "\"Handed to someone\" on an entry remembers who spent or carried the money for you. No balance changes.",
+    "What the app has learned, Daily plan, Money SMS and the page of a calculation under Profit or loss show more and are easier to use.",
+    "In the calculator, \"Use this amount\" is above the keys.",
+    "More is in four short groups. Look and language share one page, and so do reminders and the lock."
+  ]
+}
